@@ -1,0 +1,46 @@
+from app.schemas.auth import (
+    AuthSessionResponse,
+    ForgotPasswordRequest,
+    LoginRequest,
+    RegisterRequest,
+    RegisterResponse,
+    ResendVerificationRequest,
+    ResetPasswordRequest,
+    VerifyEmailRequest,
+)
+from app.schemas.common import ErrorResponse, MessageResponse
+from app.schemas.me import (
+    ChangePasswordRequest,
+    MeResponse,
+    PreferencesPatchRequest,
+    PreferencesSchema,
+    ProfilePatchRequest,
+    ProfileSchema,
+    WalletSummarySchema,
+    WantItemSchema,
+    WantsPutRequest,
+    WantsResponse,
+)
+
+__all__ = [
+    "AuthSessionResponse",
+    "ChangePasswordRequest",
+    "ErrorResponse",
+    "ForgotPasswordRequest",
+    "LoginRequest",
+    "MeResponse",
+    "MessageResponse",
+    "PreferencesPatchRequest",
+    "PreferencesSchema",
+    "ProfilePatchRequest",
+    "ProfileSchema",
+    "RegisterRequest",
+    "RegisterResponse",
+    "ResendVerificationRequest",
+    "ResetPasswordRequest",
+    "VerifyEmailRequest",
+    "WalletSummarySchema",
+    "WantItemSchema",
+    "WantsPutRequest",
+    "WantsResponse",
+]

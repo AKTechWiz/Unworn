@@ -1,0 +1,41 @@
+/* Unworn Design Tokens — Warm Editorial Thrift
+   Source of truth: prompt.md Section 7 */
+
+:root {
+  /* Core palette */
+  --paper: #FAF6EF;
+  --surface: #FFFFFF;
+  --ink: #1C1A17;
+  --muted: #6B655C;
+  --line: #E7DFD2;
+
+  /* Brand & semantic accents */
+  --primary: #1F4D3A;        /* Forest — buttons, links, active states */
+  --primary-hover: #173B2C;
+  --primary-foreground: #FAF6EF;
+
+  --accent: #C4572F;         /* Terracotta — mutual-match & emphasis, sparingly */
+  --accent-foreground: #FFFFFF;
+
+  --sage: #DCE6D5;           /* Soft badges, sustainability areas */
+  --sage-ink: #1F4D3A;
+
+  --token-gold: #B8892B;     /* Token hang-tag & balances only */
+  --token-gold-soft: #F7EFE0;
+
+  /* Status only */
+  --success: #2E7D4F;
+  --warning: #B7791F;
+  --danger: #B3382C;
+
+  /* Geometry & spacing */
+  --radius-card: 10px;
+  --radius-control: 10px;
+  --radius-pill: 9999px;
+  --container-max: 1200px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+}
